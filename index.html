@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="OurKeep organiza tarefas compartilhadas e só conclui quando todos fazem sua parte.">
+    <title>OurKeep — todo mundo faz sua parte</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#inicio" data-route="#inicio" aria-label="OurKeep, início">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span>ourkeep</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#app" class="button button--small button--dark" data-route="#app">Abrir meu espaço <span aria-hidden="true">↗</span></a>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false"><span class="theme-toggle__icon" aria-hidden="true">☾</span><span class="theme-toggle__label">Modo escuro</span></button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="view landing-view" data-view="inicio" id="inicio">
+          <div class="hero section-wrap">
+            <div class="hero__copy">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> organização que aproxima</p>
+              <h1>Todo mundo faz sua parte. <em>Juntos,</em> a tarefa termina.</h1>
+              <p class="hero__lead">O OurKeep deixa claro quem está fazendo o quê e só chama uma tarefa de concluída quando todos os envolvidos confirmam sua parte.</p>
+              <div class="hero__actions">
+                <a class="button button--primary" href="#app" data-route="#app">Criar meu primeiro projeto <span aria-hidden="true">→</span></a>
+                <a class="text-link" href="#como-funciona">Ver como funciona <span aria-hidden="true">↓</span></a>
+              </div>
+              <div class="hero__note"><span class="mini-check">✓</span> Feito para equipes pequenas, casas e projetos do dia a dia.</div>
+            </div>
+
+            <div class="hero__visual" aria-label="Exemplo de tarefa compartilhada">
+              <div class="orbit orbit--one"></div>
+              <div class="orbit orbit--two"></div>
+              <div class="demo-card">
+                <div class="demo-card__topline"><span class="status-pill status-pill--progress"><span class="status-dot"></span>Em andamento</span><span class="demo-menu">•••</span></div>
+                <div class="demo-card__title-row"><div><p class="demo-kicker">TAREFA COMPARTILHADA</p><h2>Preparar apresentação</h2></div><span class="demo-percent">67%</span></div>
+                <div class="progress-line"><span style="width: 67%"></span></div>
+                <div class="progress-meta"><span>2 de 3 fizeram sua parte</span><strong>quase lá</strong></div>
+                <div class="demo-people">
+                  <div class="demo-person is-done"><span class="person-avatar avatar--coral">A</span><span>Ana</span><b>✓</b></div>
+                  <div class="demo-person is-done"><span class="person-avatar avatar--blue">B</span><span>Bruno</span><b>✓</b></div>
+                  <div class="demo-person"><span class="person-avatar avatar--yellow">C</span><span>Camila</span><i>Aguardando</i></div>
+                </div>
+                <div class="demo-footer"><span class="stacked-avatars"><i class="avatar--coral">A</i><i class="avatar--blue">B</i><i class="avatar--yellow">C</i></span><span>cada parte conta</span></div>
+              </div>
+              <div class="floating-note floating-note--top"><span>✦</span><strong>Transparência</strong><small>sem cobrança escondida</small></div>
+              <div class="floating-note floating-note--bottom"><span class="floating-check">✓</span><strong>Quando todos marcam, acabou.</strong></div>
+            </div>
+          </div>
+
+          <div class="trust-strip section-wrap">
+            <span>feito para o ritmo real de todos os dias</span>
+            <div class="trust-items"><span>casa</span><span>estudos</span><span>projetos</span><span>equipes</span></div>
+          </div>
+
+          <section class="feature-section section-wrap" id="como-funciona">
+            <div class="section-heading"><p class="eyebrow">por que ourkeep?</p><h2>Menos cobrança.<br><em>Mais clareza.</em></h2><p>Uma tarefa compartilhada fica mais leve quando todo mundo sabe onde está e o que falta.</p></div>
+            <div class="feature-grid">
+              <article class="feature-card feature-card--lime"><span class="feature-icon">◌</span><p class="feature-number">01</p><h3>Visão de todos</h3><p>Uma única visão mostra a tarefa, os envolvidos e quanto falta para concluir.</p><span class="feature-arrow">↗</span></article>
+              <article class="feature-card feature-card--pink"><span class="feature-icon">✣</span><p class="feature-number">02</p><h3>Cada parte importa</h3><p>Cada executor marca seu próprio avanço. Sem confundir “começou” com “terminou”.</p><span class="feature-arrow">↗</span></article>
+              <article class="feature-card feature-card--blue"><span class="feature-icon">✓</span><p class="feature-number">03</p><h3>Final de verdade</h3><p>O status só vira concluído quando o último executor confirma que fez sua parte.</p><span class="feature-arrow">↗</span></article>
+            </div>
+          </section>
+
+          <section class="steps-section section-wrap">
+            <div class="steps-heading"><p class="eyebrow">simples assim</p><h2>Do combinado ao <em>concluído.</em></h2></div>
+            <div class="steps-list">
+              <div class="step"><span class="step-index">1</span><div><h3>Crie a tarefa</h3><p>Diga o que precisa ser feito e quem participa.</p></div></div>
+              <div class="step"><span class="step-index">2</span><div><h3>Cada um faz sua parte</h3><p>Os executores acompanham e marcam seu próprio progresso.</p></div></div>
+              <div class="step"><span class="step-index">3</span><div><h3>Todos confirmam</h3><p>O OurKeep fecha a tarefa quando ninguém ficou para trás.</p></div></div>
+            </div>
+          </section>
+
+          <section class="closing-cta section-wrap"><div><p class="eyebrow">pronto para começar?</p><h2>Uma tarefa de cada vez.<br><em>Do jeito certo.</em></h2></div><a class="button button--light" href="#app" data-route="#app">Abrir meu espaço <span aria-hidden="true">↗</span></a></section>
+        </section>
+
+        <dialog class="edit-modal" id="edit-modal" aria-labelledby="edit-modal-title">
+          <form class="edit-modal__form" id="edit-form">
+            <div class="edit-modal__topline">
+              <div><p class="eyebrow" id="edit-modal-kicker">editar</p><h2 id="edit-modal-title">Editar item</h2></div>
+              <button class="icon-button edit-modal__close" id="edit-modal-close" type="button" aria-label="Fechar edição">×</button>
+            </div>
+            <div class="field"><label for="edit-name" id="edit-name-label">Nome</label><input id="edit-name" type="text" autocomplete="off"></div>
+            <div class="field"><label for="edit-description" id="edit-description-label">Descrição <span>opcional</span></label><textarea id="edit-description" rows="3"></textarea></div>
+            <div class="field" id="edit-executors-field"><label for="edit-executors">Quem faz parte?</label><textarea id="edit-executors" rows="3" placeholder="Digite um nome por linha ou separe por vírgulas"></textarea><small>Executores já marcados mantêm seu progresso quando permanecem na tarefa.</small></div>
+            <p class="form-error" id="edit-form-error" role="alert"></p>
+            <div class="edit-modal__actions"><button class="button button--secondary" id="edit-modal-cancel" type="button">Cancelar</button><button class="button button--primary" type="submit">Salvar alterações <span aria-hidden="true">→</span></button></div>
+          </form>
+        </dialog>
+
+        <section class="view app-view" data-view="app" id="app" hidden>
+          <div class="app-intro section-wrap">
+            <a class="back-link" href="#inicio" data-route="#inicio">← Voltar para o início</a>
+            <div class="app-intro__row">
+              <div><p class="eyebrow">seu espaço ourkeep</p><h1>Organize por projeto.</h1><p>Cada projeto reúne suas próprias tarefas, pessoas envolvidas e progresso.</p></div>
+              <div class="app-badge"><span class="brand-mark"><span></span><span></span><span></span></span><small>tudo local<br>neste navegador</small></div>
+            </div>
+          </div>
+
+          <div id="project-hub" class="project-hub section-wrap">
+            <aside class="creation-panel">
+              <div class="panel-heading"><span class="panel-icon">＋</span><div><p class="eyebrow">novo projeto</p><h2>Abra um espaço</h2></div></div>
+              <form id="project-form">
+                <div class="field"><label for="project-name">Nome do projeto</label><input id="project-name" name="name" type="text" placeholder="Ex.: Mudança de escritório" autocomplete="off"><small>Escolha um nome fácil de reconhecer.</small></div>
+                <div class="field"><label for="project-description">Qual é o objetivo? <span>opcional</span></label><textarea id="project-description" name="description" rows="3" placeholder="Uma frase para dar contexto ao projeto..."></textarea></div>
+                <p class="form-error" id="project-form-error" role="alert"></p>
+                <button class="button button--primary button--full" type="submit">Criar projeto <span aria-hidden="true">→</span></button>
+              </form>
+              <div class="panel-rule"><span></span><p>Organização do OurKeep</p><span></span></div>
+              <p class="panel-footnote"><span>✓</span> Cada projeto mantém suas tarefas independentes dos demais.</p>
+            </aside>
+            <section class="project-list-panel" aria-labelledby="project-list-title">
+              <div class="tasks-heading"><div><p class="eyebrow">seus espaços</p><h2 id="project-list-title">Projetos</h2></div><div id="project-stats" class="stats" aria-live="polite"></div></div>
+              <div id="project-list" class="project-grid"></div>
+              <div id="project-empty-state" class="empty-state"><div class="empty-state__icon">✦</div><h3>Crie seu primeiro projeto</h3><p>Use o formulário ao lado para separar tarefas por contexto, equipe ou objetivo.</p></div>
+            </section>
+          </div>
+
+          <div id="project-detail" class="project-detail" hidden>
+            <div class="project-detail__head section-wrap">
+              <a class="back-link" href="#app" data-route="#app">← Voltar para projetos</a>
+              <div class="project-detail__title-row"><div><p class="eyebrow">projeto selecionado</p><h2 id="project-detail-title"></h2><p id="project-detail-description"></p></div><span id="project-detail-count" class="project-detail__count"></span></div>
+            </div>
+            <div class="workspace section-wrap">
+              <aside class="creation-panel">
+                <div class="panel-heading"><span class="panel-icon">＋</span><div><p class="eyebrow">nova tarefa</p><h2>Comece pelo combinado</h2></div></div>
+                <form id="task-form">
+                  <div class="field"><label for="task-title">O que precisa ser feito?</label><input id="task-title" name="title" type="text" placeholder="Ex.: Organizar a reunião de sexta" autocomplete="off"><small>Um título curto ajuda todo mundo a entender o foco.</small></div>
+                  <div class="field"><label for="task-description">Algum detalhe importante? <span>opcional</span></label><textarea id="task-description" name="description" rows="3" placeholder="Contexto, link ou próximo passo..."></textarea></div>
+                  <div class="field"><label for="task-executors">Quem faz parte?</label><textarea id="task-executors" name="executors" rows="3" placeholder="Digite um nome por linha ou separe por vírgulas"></textarea><small>Adicione pelo menos uma pessoa. Nomes repetidos são agrupados.</small></div>
+                  <p class="form-error" id="form-error" role="alert"></p>
+                  <button class="button button--primary button--full" type="submit">Criar tarefa <span aria-hidden="true">→</span></button>
+                </form>
+                <div class="panel-rule"><span></span><p>Regra do OurKeep</p><span></span></div>
+                <p class="panel-footnote"><span>✓</span> A tarefa só será concluída quando todos os executores marcarem sua parte.</p>
+              </aside>
+              <section class="tasks-panel" aria-labelledby="app-title">
+                <div class="tasks-heading"><div><p class="eyebrow">acompanhamento</p><h2 id="app-title">Tarefas do projeto</h2></div><div id="task-stats" class="stats" aria-live="polite"></div></div>
+                <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+                <div id="task-list" class="task-list"></div>
+                <div id="empty-state" class="empty-state"><div class="empty-state__icon">✦</div><h3>Ainda não há tarefas por aqui</h3><p>Comece pelo formulário ao lado. Quando houver uma tarefa, o progresso de cada executor aparece nesta área.</p></div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer"><span>ourkeep <span class="footer-dot">●</span></span><span>feito para terminar junto</span></footer>
+    </div>
+
+    <script src="src/task-model.js"></script>
+    <script src="src/project-model.js"></script>
+    <script src="src/app.js"></script>
+  </body>
+</html>

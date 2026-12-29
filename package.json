@@ -1,0 +1,9 @@
+{
+  "name": "ourkeep-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OurKeep — tarefas compartilhadas com conclusão por consenso dos executores.",
+  "scripts": {
+    "test": "node test/task-model.test.js"
+  }
+}
